@@ -1,0 +1,36 @@
+{
+  "id": "windows_security",
+  "name": "Windows Güvenlik Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "virüs",
+    "virus",
+    "defender",
+    "antivirüs",
+    "antivirus",
+    "güvenlik",
+    "security",
+    "tarama",
+    "scan",
+    "update",
+    "güncelleme"
+  ],
+  "process_names": [
+    "windowssecurity.exe",
+    "securityhealthsystray.exe"
+  ],
+  "app_names": [
+    "Windows Security",
+    "Windows Güvenliği",
+    "Settings"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

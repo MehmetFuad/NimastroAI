@@ -1,0 +1,36 @@
+{
+  "id": "automation",
+  "name": "Otomasyon",
+  "type": "automation",
+  "version": "1.0.0",
+  "triggers": [
+    "aç",
+    "başlat",
+    "kapat",
+    "kaydet",
+    "otomatik",
+    "open",
+    "launch",
+    "start"
+  ],
+  "process_names": [],
+  "app_names": [
+    "Notepad",
+    "Calculator",
+    "Chrome",
+    "Microsoft Edge",
+    "File Explorer",
+    "Settings",
+    "Excel",
+    "Word",
+    "Visual Studio Code"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

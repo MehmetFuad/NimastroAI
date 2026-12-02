@@ -1,0 +1,29 @@
+{
+  "id": "word_coach",
+  "name": "Word Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "word",
+    "belge",
+    "document",
+    "paragraf",
+    "pdf",
+    "yazı"
+  ],
+  "process_names": [
+    "winword.exe"
+  ],
+  "app_names": [
+    "Word",
+    "Microsoft Word"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

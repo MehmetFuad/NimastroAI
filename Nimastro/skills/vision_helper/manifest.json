@@ -1,0 +1,23 @@
+{
+  "id": "vision_helper",
+  "name": "Görsel Yardım",
+  "type": "vision",
+  "version": "1.0.0",
+  "triggers": [
+    "ekranda ne",
+    "ne var",
+    "oku",
+    "analiz",
+    "görsel",
+    "screen"
+  ],
+  "process_names": [],
+  "app_names": [],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

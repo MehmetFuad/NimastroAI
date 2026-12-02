@@ -1,0 +1,30 @@
+{
+  "id": "excel_coach",
+  "name": "Excel Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "excel",
+    "hücre",
+    "formül",
+    "formula",
+    "pivot",
+    "tablo",
+    "sheet"
+  ],
+  "process_names": [
+    "excel.exe"
+  ],
+  "app_names": [
+    "Excel",
+    "Microsoft Excel"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

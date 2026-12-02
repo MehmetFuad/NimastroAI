@@ -1,0 +1,23 @@
+{
+  "id": "english_coach",
+  "name": "İngilizce Koçu",
+  "type": "language",
+  "version": "1.0.0",
+  "triggers": [
+    "ingilizce",
+    "english",
+    "translate",
+    "çevir",
+    "kelime",
+    "grammar"
+  ],
+  "process_names": [],
+  "app_names": [],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

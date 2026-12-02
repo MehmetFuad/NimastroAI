@@ -1,0 +1,32 @@
+{
+  "id": "git_coach",
+  "name": "Git Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "git",
+    "commit",
+    "push",
+    "pull",
+    "branch",
+    "merge",
+    "repo",
+    "sürüm"
+  ],
+  "process_names": [
+    "git.exe",
+    "git-bash.exe"
+  ],
+  "app_names": [
+    "Git Bash",
+    "GitHub Desktop"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

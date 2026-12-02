@@ -1,0 +1,22 @@
+{
+  "id": "turkish_coach",
+  "name": "Türkçe Koçu",
+  "type": "language",
+  "version": "1.0.0",
+  "triggers": [
+    "türkçe",
+    "turkce",
+    "turkish",
+    "dil bilgisi",
+    "yazım"
+  ],
+  "process_names": [],
+  "app_names": [],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

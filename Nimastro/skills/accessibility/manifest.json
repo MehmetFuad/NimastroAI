@@ -1,0 +1,22 @@
+{
+  "id": "accessibility",
+  "name": "Erişilebilirlik",
+  "type": "accessibility",
+  "version": "1.0.0",
+  "triggers": [
+    "erişilebilirlik",
+    "accessibility",
+    "yüksek kontrast",
+    "büyük yazı",
+    "ekran okuyucu"
+  ],
+  "process_names": [],
+  "app_names": [],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

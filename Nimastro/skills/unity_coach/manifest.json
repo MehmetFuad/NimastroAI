@@ -1,0 +1,30 @@
+{
+  "id": "unity_coach",
+  "name": "Unity Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "unity",
+    "prefab",
+    "inspector",
+    "gameobject",
+    "sahne",
+    "scene",
+    "hierarchy"
+  ],
+  "process_names": [
+    "unity.exe"
+  ],
+  "app_names": [
+    "Unity",
+    "Unity Hub"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

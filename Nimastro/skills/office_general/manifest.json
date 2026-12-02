@@ -1,0 +1,32 @@
+{
+  "id": "office_general",
+  "name": "Office Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "office",
+    "microsoft",
+    "powerpoint",
+    "outlook",
+    "onedrive",
+    "ofis"
+  ],
+  "process_names": [
+    "powerpnt.exe",
+    "outlook.exe",
+    "onenote.exe"
+  ],
+  "app_names": [
+    "PowerPoint",
+    "Outlook",
+    "OneNote"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

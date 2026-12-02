@@ -1,0 +1,29 @@
+{
+  "id": "blender_coach",
+  "name": "Blender Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "blender",
+    "extrude",
+    "modifier",
+    "uv",
+    "render",
+    "mesh",
+    "sculpt"
+  ],
+  "process_names": [
+    "blender.exe"
+  ],
+  "app_names": [
+    "Blender"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "vscode_coach",
+  "name": "VS Code Koçu",
+  "type": "coach",
+  "version": "1.0.0",
+  "triggers": [
+    "vscode",
+    "vs code",
+    "visual studio code",
+    "terminal",
+    "debug",
+    "extension",
+    "kod"
+  ],
+  "process_names": [
+    "code.exe"
+  ],
+  "app_names": [
+    "Visual Studio Code",
+    "VS Code"
+  ],
+  "permissions": [
+    "screen_read",
+    "overlay_draw",
+    "voice",
+    "launch_app"
+  ],
+  "knowledge": "knowledge.md",
+  "premium": false
+}

@@ -1,0 +1,18 @@
+# Nimastro — Windows masaüstü ekran koçu
+# Kurulum: python -m pip install -r requirements.txt
+PyQt5>=5.15
+mss>=9.0
+Pillow>=10.0
+edge-tts>=6.1.0
+sounddevice>=0.4.6
+numpy>=1.24
+pygame>=2.5
+google-genai>=1.0.0
+python-dotenv>=1.0
+requests>=2.31
+pywin32>=306
+psutil>=5.9
+
+# --- Windows UI Automation + skill imzalari (v1.1) ---
+uiautomation>=2.0
+cryptography>=41.0
