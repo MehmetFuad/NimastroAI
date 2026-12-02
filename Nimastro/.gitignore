@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+nimastro.log
+captures/
+
+settings.json
+data/
+telemetry.jsonl
+dist/
+packaging/output/
+packaging/build/
+packaging/__pycache__/
